@@ -26,13 +26,13 @@
 <body>
 <main>
 <h1>Tap Tap Parade Privacy Policy</h1>
-<p class="meta">Effective 27 December 2026 · Developer: P W G Dilan Shaminda</p>
+<p class="meta">Effective 31 December 2026 · Developer: P W G Dilan Shaminda (Palverse Games)</p>
 
 <div class="summary">
 <strong>In short</strong>
 <ul>
-  <li>You do not need an account to play. We do not collect your name, email or contacts.</li>
-  <li>Your progress is saved only on your device.</li>
+  <li>You can play without creating a game account. If you choose to email us, we receive your email address and the information you send.</li>
+  <li>Your progress is saved on your device. Your device may back it up. See <a href="#deletion">how to manage and delete data</a>.</li>
   <li>On Android, Google Analytics for Firebase is off by default. Only players aged 18 or over who choose to share game data can turn it on.</li>
   <li>On Android, the game can show full-screen ads and optional rewarded videos from Google AdMob. If you skip the age question in the updated game, we request only child-safe, non-personalised ads.</li>
   <li>Leaderboards use Google Play Games (Android) or Apple Game Center (iOS). Purchases go through Google Play or the App Store.</li>
@@ -42,20 +42,20 @@
 <p>This policy explains what information Tap Tap Parade (the "game", package <code>com.palverse.taptapparade</code>) handles, why, and the choices you have. "We" and "us" mean P W G Dilan Shaminda, the developer of the game.</p>
 
 <h2>1. Information stored on your device</h2>
-<p>The game saves your progress and settings on your device. These include your levels, stars, gems, boosts, items, best scores, sound and vibration settings, the result of the age question, whether you have seen the Google Play Games invitation and your analytics choice. We do not receive this save file. Deleting the game or its app data removes it.</p>
+<p>The game stores your progress, scores, gems, boosts, purchases and settings locally. These include your age group or choice to skip, your analytics choice and whether you have seen the Play Games invitation. We do not receive your save file. Android or iOS may back it up or restore it when you reinstall the game or change devices, depending on your settings.</p>
 
 <h2>2. The age question</h2>
 <p>On Android, the game asks for your birth year before showing ads. The game discards the year and saves only your age group or your choice to skip on your device. It uses that choice to decide which ads it can request and whether to offer optional analytics. You can change your answer in <strong>Settings → Change age</strong>.</p>
 <ul>
   <li><strong>Under 13.</strong> If your birth year indicates you may be under 13, the game requests and shows no ads.</li>
   <li><strong>Skip.</strong> In the updated game, skipping means your age is unknown. The game requests only G-rated, child-safe, non-personalised ads from Google AdMob. It applies child-directed treatment and disables the publisher first-party ID for these ads. Automatic ads can appear only when a run ends. Older versions treated a skipped answer like an under-13 answer. Those saved answers remain ad-free unless you answer again.</li>
-  <li><strong>Ages 13 to 17.</strong> The game uses under-age protections and requests non-personalised ads with a teen content limit.</li>
+  <li><strong>Ages 13 to 17.</strong> The game applies under-age protections and requests non-personalised ads. Android builds from version code 12 request a G content limit for every age group that receives ads. Earlier builds may use a teen limit for this group.</li>
   <li><strong>Age 18 and over.</strong> Ads follow the privacy choices described in section 3.</li>
 </ul>
 
 <h2>3. Advertising (Android)</h2>
-<p>In the updated game, automatic full-screen ads from Google AdMob can appear only at game over, after you lose your last life. Earlier versions could show an ad during a run after a lost life. You can also choose to watch a rewarded video for a second chance or bonus gems. VIP players see no ads.</p>
-<p>Even for non-personalised ads, Google may process your IP address, approximate location derived from it, device and app information, and how you interact with ads. Google uses these details to deliver and measure ads and prevent fraud. For adults, Google may also use the Android advertising ID and personalise ads where permitted by your settings and applicable rules. We do not receive this information in a form that identifies you.</p>
+<p>In the updated game, automatic full-screen ads from Google AdMob can appear at game over after your last life. Earlier versions could show an ad after a lost life during a run. You may also choose to watch an ad for a second chance, extra gems or a shield when available. VIP players see no ads.</p>
+<p>Even for non-personalised ads, Google AdMob may collect and share an IP address, approximate location inferred from it, device or account identifiers, app and ad interactions, crash logs and performance information such as loading times. Google uses these for advertising, analytics and fraud prevention. For adults, Google may use the Android advertising ID and personalise ads where your settings and applicable rules permit.</p>
 <p>In the European Economic Area, the UK, Switzerland and other places where the law requires it, the game shows Google's consent form before personalised ads, and a <strong>Privacy options</strong> button appears in Settings so you can change your choice at any time. You can also reset or delete your advertising ID, or opt out of ad personalisation, in your device settings.</p>
 <p>Learn more in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 <p>The iOS version of the game currently shows no ads.</p>
@@ -65,9 +65,12 @@
 <p>If you agree, Google processes an app instance identifier, app version, device and operating system details, approximate location derived from your IP address, sessions and interactions. These can include purchases, levels played, scores, ad requests, impressions, failures and rewards. We use reports to see where players encounter difficulties and whether ads load and display correctly. We do not send your birth year, name or leaderboard ID in game events. We disable advertising ID collection and ad personalisation for Analytics.</p>
 <p>Use <strong>Settings → Analytics On</strong> to stop future collection and reset local analytics data. Choosing a younger age group or skipping the age question also turns it off. This does not erase data already sent to Google. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> for details about how Google processes data.</p>
 
+<h3>Firebase Remote Config (Android)</h3>
+<p>In versions with Remote Config, the game checks for updated settings at startup when an adult has enabled analytics. These settings control features such as how often ads can appear. Otherwise, the game uses local defaults. Google Firebase uses an installation ID, app and system versions, country, language and time zone to provide the settings. An installation ID identifies an installation of the app. It is separate from your Play Games profile. See <a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a>.</p>
+
 <h2>4. Leaderboards</h2>
 <p>On Android, the game checks for an existing <strong>Google Play Games</strong> sign-in at startup. If you are signed out, the updated game offers to connect once per save. You can choose <strong>Not now</strong> and sign in later from <strong>Ranks</strong>. On iOS the game uses <strong>Apple Game Center</strong>.</p>
-<p>When connected, the game posts your scores and stars to leaderboards and displays scores from other players. Google or Apple handles your player name, ID and scores. Other players may see your profile and scores, depending on your privacy settings. These services have their own privacy policies.</p>
+<p>When connected, the game submits scores and stars to the platform leaderboard. It reads player IDs, display names and scores to show rankings and identify your entry. Other players may see your profile and scores depending on your platform privacy settings. Google and Apple manage these profiles under their own policies.</p>
 <ul>
   <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a> (Google Play Games)</li>
   <li><a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a> (Game Center)</li>
@@ -75,7 +78,8 @@
 <p>You can play without signing in. You can change your profile visibility, or remove your Play Games or Game Center data, in those apps or your account settings.</p>
 
 <h2>5. In-app purchases</h2>
-<p>The Shop sells optional items, such as gem packs, a Starter Pack and VIP, for real money. Payments are handled entirely by Google Play or the Apple App Store. We never see or store your card or payment details. The game receives only a purchase confirmation (the product and a transaction receipt) so it can deliver the item, and it uses Unity In-App Purchasing to talk to the store.</p>
+<p>The Shop offers gem packs, a Starter Pack and VIP. Google Play or the Apple App Store processes payments. We do not receive your full card number or security code. The game connects to the store at startup to check available products and restore eligible purchases.</p>
+<p>We use Unity In-App Purchasing to deliver purchases and prevent duplicate transactions. Unity may process product, price, receipt and purchase history, user, installation and session identifiers, country inferred from IP address, device information, crash logs, diagnostics and performance data to operate the service and report transactions and performance. Store services operate separately from optional Firebase Analytics. See <a href="https://unity.com/legal/privacy-policy">Unity’s privacy policy</a>.</p>
 
 <h2>6. What we do not do</h2>
 <ul>
@@ -86,10 +90,18 @@
 </ul>
 
 <h2>7. Children</h2>
-<p>We do not knowingly collect personal information from children. If a birth year indicates the player may be under 13, the game shows no ads. If the player skips the question in the updated game, only child-directed, non-personalised ads are requested as described above. Leaderboards and purchases go through Google or Apple, whose family and parental controls apply. If you believe a child has provided personal information through the game, contact us and we will help.</p>
+<p>The game is intended for teens and adults. Players who may be under 13 receive no ads. In the updated game, a skipped answer allows only child-directed, non-personalised ad requests. Optional Firebase Analytics is off for both groups. Store and platform sign-in checks can still run. Family and parental controls from Google and Apple apply to their services. Parents and guardians with privacy concerns can contact us below.</p>
 
-<h2>8. Your rights</h2>
-<p>Depending on where you live (for example under the GDPR in Europe or the CCPA in California), you may have rights to access, correct, delete or object to the use of your personal information. Contact us below for help with your request. You can also contact Google or Apple about the information they handle through their services.</p>
+<h2 id="deletion">8. Retention, deletion and your rights</h2>
+<p>Your local save stays on the device until you remove it or the device clears it. We do not have a central player account or a tool to locate and erase all game data using an email address.</p>
+<ul>
+  <li><strong>Local progress.</strong> On Android, open Settings → Apps → Tap Tap Parade → Storage and clear the app’s data. On iOS, delete the app. <strong>This can permanently erase your progress, gems and settings.</strong> Check your device backup settings separately. Removing a local save does not remove store transactions or online scores.</li>
+  <li><strong>Leaderboards.</strong> Follow <a href="https://support.google.com/googleplay/answer/9130646?hl=en">Google’s Play Games deletion instructions</a> for this game or use your Apple account controls for Game Center. Removing a profile can affect other games.</li>
+  <li><strong>Ads and analytics.</strong> Use the choices in section 3 to stop optional analytics or change ad consent. These controls do not erase previous reports. Google retains analytics data according to the project’s retention settings and its service policies. Aggregated statistics may remain.</li>
+  <li><strong>Store and service records.</strong> Google, Apple and Unity apply their own retention periods for providing services, preventing fraud and meeting legal or accounting obligations. Use their privacy links above to review your options. We cannot erase their independent records from the game.</li>
+</ul>
+<p>Data in transit to the services described here uses encrypted connections. If you contact us, we use your correspondence to answer your inquiry and retain it as needed to resolve the matter or meet legal obligations. Please do not send passwords or card details.</p>
+<p>Depending on where you live, you may have rights to access, correct, delete or object to processing of your information. Contact us below about your rights or data we control. We may need to verify your identity. An email address alone cannot reliably identify gameplay or analytics records.</p>
 
 <h2>9. Changes to this policy</h2>
 <p>If the game changes how it handles information, we will update this page and the date at the top.</p>
